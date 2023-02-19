@@ -20,6 +20,7 @@ Our app aims to provide researchers with the necessary tools to easily visualize
 * Support for custom annotation types and modifying of preexisting annotations
 * Export tools for user-modified datasets for supported datatypes
 ​
+
 ![LVT1](https://user-images.githubusercontent.com/35878041/219971980-bf140e27-94dc-4973-86ad-5291165b776d.png)
 
 
