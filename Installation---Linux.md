@@ -5,7 +5,7 @@
 ```
 git clone https://github.com/nicorev/LVT
 ```
-**_NOTE:_** If any command doesn't exist, run sudo apt-get install <command> for Debian based systems
+> **_NOTE:_** If any command doesn't exist, run sudo apt-get install <command> for Debian based systems
 
 ### Check your python version
 
@@ -27,9 +27,9 @@ cd LVT/src
 //Finally, install dependencies
 pipenv install
 ```
-**_NOTE:_** Adding the export line to your .bashrc ensures that all new shells have the correct environment variable setup
+> **_NOTE:_** Adding the export line to your .bashrc ensures that all new shells have the correct environment variable setup
 
 ### Finished
 Now that all dependencies are installed, you are ready to use the GUI application.
 
-**_NOTE:_** This tutorial only installs the base dependencies for the visualization application. To use conversion tools, you may need to augment your environment. Instructions to do this for each conversion tool are found in their section
+> **_NOTE:_** This tutorial only installs the base dependencies for the visualization application. To use conversion tools, you may need to augment your environment. Instructions to do this for each conversion tool are found in their section
