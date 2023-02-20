@@ -1,5 +1,6 @@
 ## Video Walkthrough
-A video walkthrough can be found here: [Editing Tool Walkthrough](​https://youtu.be/WYdVjHIv8ag)
+A video walkthrough can be found here: 
+[Editing Tool Walkthrough](​https://youtu.be/WYdVjHIv8ag)
 
 ***
 ## Starting Annotation Editing Mode
