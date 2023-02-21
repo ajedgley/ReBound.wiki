@@ -24,3 +24,5 @@
 ### About Our Project
 
 ### License
+
+[License](https://github.com/ajedgley/ReBound/wiki/License)
