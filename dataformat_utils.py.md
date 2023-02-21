@@ -48,9 +48,9 @@ This function extracts the vehicle frame data. This function must be called once
 ## create_frame_bounding_directory()
 ### Arguments:
 * path <str>
-  * path to directory created previously
+  * Path to directory created previously
 * frame_num <int>
-  * zero-indexed integer that specifies the frame this data corresponds to
+  * Zero-indexed integer that specifies the frame this data corresponds to
 * origins [n, 3]
   * n x 3 matrix that represents the list of box origins in vehicle frame
 * sizes [n, 3]
@@ -58,17 +58,17 @@ This function extracts the vehicle frame data. This function must be called once
 * rotations [n, 4]
   * n x 4 matrix that represents the rotations of the boxes as a list of quaternions with respect to vehicle frame.
 * annotation names [str]
-  * list of strings representing the names of the boxes
+  * List of strings representing the names of the boxes
 * confidences [int]
-  * list of integers representing the confidences of the boxes. This is a percentage value in [0,100]
+  * List of integers representing the confidences of the boxes. This is a percentage value in [0,100]
 * predicted <bool> default=False
-  * boolean that specifies if this is predicted or ground truth data
+  * Boolean that specifies if this is predicted or ground truth data
 * id <str>
-  * unique identifier to track box across frames
+  * Unique identifier to track box across frames
 * internal_pts <int>
-  * number of lidar points inside the box
+  * Number of lidar points inside the box
 * data <dict> default=None
-  * stores additional data as needed
+  * Stores additional data as needed
 ### Returns: None
 This function is used to import ground truth or predicted annotation data. The lists specified as arugments should all be the same length. The nth element in each list represents the nth box in the frame.
 For ground truth boxes, the confidence should be 100
@@ -76,13 +76,59 @@ For ground truth boxes, the confidence should be 100
 ## add_rgb_frame_from_jpg()
 ### Arguments:
 * path <str>
-  * path to directory created previously
+  * Path to directory created previously
 * name <str>
-  * name of RGB sensor this image data corresponds to
+  * Name of RGB sensor this image data corresponds to
 * frame_num <int>
-  * zero-indexed integer representing the frame this data corresponds to
+  * Zero-indexed integer representing the frame this data corresponds to
 * input_path
-  * path to a jpg image that should be copied into the target directory
+  * Path to a jpg image that should be copied into the target directory
 ### Returns: None
 This function is used to import rgb data. It should be called every frame for each camera sensor. This function assumes that the data is already stored in jpg format so it expects a path.
 > **_NOTE:_** Alternatively a user can use "add rgb frame()" if the data isn't natively stored in jpg format
+
+## add_rgb_frame()
+### Arguments:
+* path <str>
+  * Path to directory created previously
+* name <str>
+  * Name of RGB sensor this image data corresponds to
+* frame_num <int>
+  * Zero-indexed integer representing the frame this data corresponds to
+* image <object>
+  * A PIL image object containing image data to be saved
+### Returns: None
+This function is used to import rgb data. Specifically it can save data from a PIL object, this is useful when the original data is not stored in jpg format
+> **_NOTE:_** Alternatively a user can use "add rgb frame from jpg()" if they already have the image data saved in jpg format
+
+## add_lidar_frame()
+### Arguments:
+* path <str>
+  * Path to directory created previously
+* name <str>
+  * Name of Lidar sensor this data corresponds to
+* frame_num <int>
+  * Zero-index integer representing the frame this data corresponds to
+* points [n, 3]
+  * n x 3 list of floats that represent the list of points in vehicle frame
+* translation [x,y,z]
+  * List of flaots representing the sensor's translation from the vehicle frame
+### Returns: None
+This function is used to add lidar pointcloud data from one sensor for one frame. 
+## add_metadata()
+### Arguments:
+* path <str>
+  * The path to the LCT directory
+* source_format <str>
+  * The original datatype of the dataset (i.e. nuScenes, Waymo, Argoverse)
+* files <str>
+  * The list of files containing the extra data to recombine during export
+### Returns: None
+Recombines the metadata that was removed during the initial conversion to the LVT generic format. 
+## add_timestamps()
+### Arguments:
+* path <str>
+  * The path to the LCT directory
+* timestamps <object>[N]
+  * The timestamps for each scene
+### Returns: None
