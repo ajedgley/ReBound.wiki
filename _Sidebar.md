@@ -22,3 +22,5 @@
 [geometry_utils.py](https://github.com/ajedgley/ReBound/wiki/geometry_utils.py)
 
 ### About Our Project
+
+### License
