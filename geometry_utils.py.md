@@ -3,7 +3,7 @@ Contains general functions that are mainly used for geometry.
 ### Arguments:
 * transform_matrix [16]
   * A list of 16 floats that represent a flattened 4x4 transform matrix
-### Returns: 2-tuple ([x,y,z] [w,x,y,z]) That represent the translation vector and rotation quaternion
+### Returns: 2-tuple ([x,y,z] [w,x,y,z]) that represents the translation vector and rotation quaternion
 ## is_overlapping()
 ### Arguments:
 * box1 {dict}
