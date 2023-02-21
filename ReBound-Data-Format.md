@@ -46,3 +46,33 @@ Inside each specific sensor directory is a list of jpg pictures that correspond 
     "matrix": <list[3]>[3] 3x3 intrinsic matrix
 }
 ```
+
+### Ego
+The ego directory stores the vehicle frame data for the scene. It simply has a list of numbered json files that correspond to each frame in a scene. Each json file should just be called n.json with n being the frame number indexed at 0. 
+```
+{
+    "translation": <float>[3] location of vehicle in global frame
+    "rotation": <float>[4] rotation of vehicle: quaternion [w,x,y,z]
+}
+```
+### Pointcloud
+The pointcloud directory is set up similarly to the cameras directory. For a vehicle with multiple lidar sensors, each sensor should have its own inner directory. The name of the inner directory should be the name of the sensor.
+Inside each sensor directory is a list of pcd files. The name of the pcd files should be a number representing the corresponding frame. The pcd files are setup using the pcd spec found here https://pointclouds.org/documentation/tutorials/pcd_file_format.html
+Note that the extrinsic data for the sensor is stored using the VIEWPOINT field within the pcd file.
+All pointcloud points should be in vehicle frame
+### Pred_bounding
+The pred_bounding directory is setup almost exactly like the normal bounding directory, it is used to store the predicted bounding information for a scene. The only difference is that it contains a json file called annotation_map.json This is currently unused, but it defines what the correct mapping should be between predicted annotation names and ground truth annotation names. This is necessary since some models may not produce annotations that exactly match the provided ground truth annotations.
+## Additional Files
+### metadata.json
+```
+{
+    "source-format": <str>     original format that the generic data was converted from
+    "filenames":     <str>[N]  names of relevant files
+}
+```
+### timestamps.json
+```
+{
+    "timestamps": <str>[N] info needed to get timestamps
+}
+```
