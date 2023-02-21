@@ -23,6 +23,8 @@
 
 ### About Our Project
 
+[Annotation Editing Tool](https://github.com/ajedgley/ReBound/wiki/Annotation-Editing-Tool)
+
 ### License
 
 [License](https://github.com/ajedgley/ReBound/wiki/License)
