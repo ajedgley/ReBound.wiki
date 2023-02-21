@@ -1,5 +1,4 @@
 # Rebound - An Open-Source LiDAR Visualization and Customization Tool
-***
 
 ReBound aims to reduce the time AV researchers spend dealing with dataset API issues so they can spend more time analyzing data. Researchers are able to load in data and immediately visualize it as LiDAR point clouds or RGB images.
 
