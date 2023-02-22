@@ -36,6 +36,8 @@
 
 [Annotation Editing Tool](https://github.com/ajedgley/ReBound/wiki/Annotation-Editing-Tool)
 
+[Contributing, Feature Requests and Bug Reports](https://github.com/ajedgley/ReBound/wiki/Contributing,-Feature-Requests,-and-Bug-Reports)
+
 ### License
 
 [License](https://github.com/ajedgley/ReBound/wiki/License)
