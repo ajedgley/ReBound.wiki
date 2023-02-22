@@ -1,0 +1,8 @@
+### Overview
+Our application aims to make it easier to visualize sensor data from a variety of different data formats. We achieve this by enforcing a modular structure to our process flow, where the user must first convert their data to an intermediary format using a conversion script. Our hope is that a user would only have to write this script once for each data format, and share it with others to make that data format easier to use. 
+
+Once the data is in our simple format, our application can load the data for one scene at a time. A user can then visualize all of the data pertaining to that scene through an interactive GUI, instead of editing scripts manually each time they want to switch to a different sensor or frame.
+
+Through the annotation filtering and searching functionality provided by our application, the user can easily find examples of problematic test cases within a scene. A user can automatically scan for False Positives, Undetected Objects, and Incorrect Annotations. For example if a user is interested in bicycles, they can automatically scan the scene for all of the aforementioned errors. After they get the error list, they can easily jump to the frame where the error ocurrs. The user can then switch the RGB camera view to show the error, and navigate through the point cloud to find the error as well.
+### Background
+This project was developed during a semester of CMSC435 at the University of Maryland with professor James Purtilo. Our team of 7 students designed, proposed, built, and tested this application for a graduate student at Carnegie Mellon University.
