@@ -34,6 +34,8 @@
 
 ### About Our Project
 
+[Visualization Tool](https://github.com/ajedgley/ReBound/wiki/Visualization-Tool)
+
 [Annotation Editing Tool](https://github.com/ajedgley/ReBound/wiki/Annotation-Editing-Tool)
 
 [Contributing, Feature Requests and Bug Reports](https://github.com/ajedgley/ReBound/wiki/Contributing,-Feature-Requests,-and-Bug-Reports)
